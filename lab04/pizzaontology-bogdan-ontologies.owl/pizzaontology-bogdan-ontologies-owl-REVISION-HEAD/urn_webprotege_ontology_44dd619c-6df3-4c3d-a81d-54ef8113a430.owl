@@ -1,0 +1,268 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="urn:webprotege:ontology:44dd619c-6df3-4c3d-a81d-54ef8113a430#"
+     xml:base="urn:webprotege:ontology:44dd619c-6df3-4c3d-a81d-54ef8113a430"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:webprotege="http://webprotege.stanford.edu/">
+    <owl:Ontology rdf:about="urn:webprotege:ontology:44dd619c-6df3-4c3d-a81d-54ef8113a430"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/R88SUOl6ZfreniQ4Zmpqnhp -->
+
+    <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/R88SUOl6ZfreniQ4Zmpqnhp">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/Rh3NKdW1se4eU5opsOrhXN"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/R9pNJfOpVGsE5hxaeOJir9"/>
+        <rdfs:label>likesTopping</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9FbvnaztfVITNvP0rfFu4P -->
+
+    <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/R9FbvnaztfVITNvP0rfFu4P">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/Rh3NKdW1se4eU5opsOrhXN"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/R87Io8RdOqCRCZf2pnmUSoS"/>
+        <rdfs:label>likePizza</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/Rv0d5xCDKfkEK7fhUyQo4m -->
+
+    <owl:ObjectProperty rdf:about="http://webprotege.stanford.edu/Rv0d5xCDKfkEK7fhUyQo4m">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/R87Io8RdOqCRCZf2pnmUSoS"/>
+        <rdfs:range rdf:resource="http://webprotege.stanford.edu/R9pNJfOpVGsE5hxaeOJir9"/>
+        <rdfs:label>hasTopping</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/R87Xgulsy4iwocmnBjp6wpC -->
+
+    <owl:DatatypeProperty rdf:about="http://webprotege.stanford.edu/R87Xgulsy4iwocmnBjp6wpC">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/R87Io8RdOqCRCZf2pnmUSoS"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label>hasCalories</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RDn7wBzChm1CETJDHocP0SD -->
+
+    <owl:DatatypeProperty rdf:about="http://webprotege.stanford.edu/RDn7wBzChm1CETJDHocP0SD">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/R87Io8RdOqCRCZf2pnmUSoS"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>hasPrice</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RiRXV8d0SdNpU4oUKnlchM -->
+
+    <owl:DatatypeProperty rdf:about="http://webprotege.stanford.edu/RiRXV8d0SdNpU4oUKnlchM">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://webprotege.stanford.edu/Rh3NKdW1se4eU5opsOrhXN"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label>hasUserHash</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/R7p8n3sNgvUGEfX09O1syLb -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R7p8n3sNgvUGEfX09O1syLb">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9pNJfOpVGsE5hxaeOJir9"/>
+        <rdfs:label>TomatoTopping</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R80bomEX2HMkCYRu0yjPsHH -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R80bomEX2HMkCYRu0yjPsHH">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R87Io8RdOqCRCZf2pnmUSoS"/>
+        <rdfs:label>DiavolaPizza</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R87Io8RdOqCRCZf2pnmUSoS -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R87Io8RdOqCRCZf2pnmUSoS">
+        <rdfs:label>Pizza</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R91VE2ZpAcb72CrL01alfax -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R91VE2ZpAcb72CrL01alfax">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R87Io8RdOqCRCZf2pnmUSoS"/>
+        <rdfs:label>CheesePizza</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9pNJfOpVGsE5hxaeOJir9 -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/R9pNJfOpVGsE5hxaeOJir9">
+        <rdfs:label>Topping</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RWki4j9Juv5khqiqXqPxHd -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/RWki4j9Juv5khqiqXqPxHd">
+        <rdfs:subClassOf rdf:resource="http://webprotege.stanford.edu/R9pNJfOpVGsE5hxaeOJir9"/>
+        <rdfs:label>SaltTopping</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://webprotege.stanford.edu/Rh3NKdW1se4eU5opsOrhXN -->
+
+    <owl:Class rdf:about="http://webprotege.stanford.edu/Rh3NKdW1se4eU5opsOrhXN">
+        <rdfs:label>User</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9DawJimPzSovhFNe6Xdq8G -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R9DawJimPzSovhFNe6Xdq8G">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R80bomEX2HMkCYRu0yjPsHH"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/Rv0d5xCDKfkEK7fhUyQo4m"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R7p8n3sNgvUGEfX09O1syLb"/>
+            </owl:Restriction>
+        </rdf:type>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/Rv0d5xCDKfkEK7fhUyQo4m"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/RWki4j9Juv5khqiqXqPxHd"/>
+            </owl:Restriction>
+        </rdf:type>
+        <webprotege:R87Xgulsy4iwocmnBjp6wpC rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1400</webprotege:R87Xgulsy4iwocmnBjp6wpC>
+        <webprotege:RDn7wBzChm1CETJDHocP0SD rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">52</webprotege:RDn7wBzChm1CETJDHocP0SD>
+        <rdfs:label>diavolaPizza1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9qKQCOmrqF8H9kyjycyVJi -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R9qKQCOmrqF8H9kyjycyVJi">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R91VE2ZpAcb72CrL01alfax"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://webprotege.stanford.edu/Rv0d5xCDKfkEK7fhUyQo4m"/>
+                <owl:someValuesFrom rdf:resource="http://webprotege.stanford.edu/R7p8n3sNgvUGEfX09O1syLb"/>
+            </owl:Restriction>
+        </rdf:type>
+        <webprotege:R87Xgulsy4iwocmnBjp6wpC rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1329</webprotege:R87Xgulsy4iwocmnBjp6wpC>
+        <webprotege:RDn7wBzChm1CETJDHocP0SD rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">47</webprotege:RDn7wBzChm1CETJDHocP0SD>
+        <rdfs:label>cheesePizza1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/R9syHrFj84eWvF1SVxHGyCC -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/R9syHrFj84eWvF1SVxHGyCC">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/RWki4j9Juv5khqiqXqPxHd"/>
+        <rdfs:label>salt1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RBVICIOG64GfSgFRsTtVqs9 -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RBVICIOG64GfSgFRsTtVqs9">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R7p8n3sNgvUGEfX09O1syLb"/>
+        <rdfs:label>tomato1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RWc2vz8YZFyWewqv4Qqjo7 -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RWc2vz8YZFyWewqv4Qqjo7">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/R91VE2ZpAcb72CrL01alfax"/>
+        <webprotege:Rv0d5xCDKfkEK7fhUyQo4m rdf:resource="http://webprotege.stanford.edu/R9syHrFj84eWvF1SVxHGyCC"/>
+        <webprotege:R87Xgulsy4iwocmnBjp6wpC rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">899</webprotege:R87Xgulsy4iwocmnBjp6wpC>
+        <webprotege:RDn7wBzChm1CETJDHocP0SD rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</webprotege:RDn7wBzChm1CETJDHocP0SD>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NoCheesePizza</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://webprotege.stanford.edu/RyCdk0jcRcLKIRw3g1KAdb -->
+
+    <owl:NamedIndividual rdf:about="http://webprotege.stanford.edu/RyCdk0jcRcLKIRw3g1KAdb">
+        <rdf:type rdf:resource="http://webprotege.stanford.edu/Rh3NKdW1se4eU5opsOrhXN"/>
+        <webprotege:R88SUOl6ZfreniQ4Zmpqnhp rdf:resource="http://webprotege.stanford.edu/RBVICIOG64GfSgFRsTtVqs9"/>
+        <webprotege:R9FbvnaztfVITNvP0rfFu4P rdf:resource="http://webprotege.stanford.edu/R9DawJimPzSovhFNe6Xdq8G"/>
+        <webprotege:RiRXV8d0SdNpU4oUKnlchM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4fff307eecd252b82b3d94b38949a46a61a922ba61c5dc45a6c44ef1f8210be6</webprotege:RiRXV8d0SdNpU4oUKnlchM>
+        <rdfs:label>euStud</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+
